@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Blogging Platform
 
 A full-stack MERN blogging platform with JWT authentication, role-based access, AI content tools, Cloudinary uploads, Stripe subscriptions, Socket.IO notifications, and a React + Vite + Tailwind frontend.
@@ -60,3 +61,6 @@ Backend variables live in the root `.env` file. The client uses `client/.env` wi
 - Cloudinary handles image uploads.
 - Stripe webhooks update subscription state.
 - Socket.IO delivers notifications in realtime.
+=======
+# blogging
+>>>>>>> 523be2abbaf85565fcc46d7fcf40b7e73ea2e9de
